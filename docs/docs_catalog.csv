@@ -1,0 +1,6 @@
+﻿"filename","doc_type","issue_version","year","notes"
+"DI-MPC-IPFDPM - Sentinel-1 Level 1 Detailed Algorithm Definition 2022 - 2.5.pdf","L1_DAD","2.5","2022","Sentinel-1 Level-1 processing detailed algorithm definition (foundation for timing/processing concepts)"
+"DI-MPC-SETAP - Update of S-1 Instrument Timing Calibration for ETAD 2023 - 1.2.pdf","ITC_Update","1.2","2023","Update of Sentinel-1 instrument timing calibration for ETAD; impacts time series continuity"
+"ETAD-DLR-DD-0008_Algorithm-Technical-Baseline-Document_2.7.pdf","ETAD_ATBD","2.7","2025","ETAD Algorithm Technical Baseline: corrections (troposphere/ionosphere/tides etc.) and processing approach"
+"ETAD-DLR-PS-0002-Sentinel-1-Extended-Timing-Annotation-Product-Definition-Document-2.8.pdf","ETAD_PDD","2.8","2025","ETAD Product Definition: purpose, applicability, versioning; what ETAD is"
+"ETAD-DLR-PS-0014_ETAD_Product_Format_Specification_1.12.pdf","ETAD_PFS","1.12","2025","ETAD Product Format Specification: NetCDF/XML structure, layers, fields"

@@ -1,0 +1,24 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (do NOT commit raw PDFs or generated caches by default)
+data/pdfs/
+data/text_cache/
+docs/firstpage_text/
+
+# Local logs
+*.log
+
+# Jupyter/Anaconda
+.ipynb_checkpoints/
+

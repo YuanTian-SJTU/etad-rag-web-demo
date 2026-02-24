@@ -1,0 +1,30 @@
+﻿# ETAD RAG Evaluation Questions (v0.1)
+# Goal: Answer with citations to the 5 PDFs.
+
+[Definition]
+1. What is ETAD and what problem does it solve?
+2. What are the two main timing corrections ETAD provides (range vs azimuth)?
+3. What major correction sources are covered (e.g., troposphere, ionosphere, tides)?
+4. Which Sentinel-1 product levels/applications can ETAD be applied to?
+5. What is the difference between PDD, PFS, and ATBD in purpose?
+
+[Usage / Practical]
+6. Why can ETAD time series become discontinuous?
+7. How can a calibration update (e.g., SETAP/ITC updates) affect continuity?
+8. What role does AUX ITC (Instrument Timing Calibration) play for ETAD?
+9. For long time series analyses, what should users watch for regarding auxiliary updates?
+10. Why is ETAD important for InSAR / centimeter-level geolocation use cases?
+
+[Format / Metadata]
+11. What is the ETAD product format (NetCDF/XML) and how is it structured?
+12. What does "layer" mean in ETAD products? Give examples.
+13. How do you identify the ETAD product version/issue from the file and/or metadata?
+14. What changed in recent issues (e.g., new layers or updates) and why does it matter?
+15. What key fields/structures should a parser focus on to read ETAD correctly?
+
+[Dynamic change / Diff]
+16. If the user switches from "general use" to "high-precision geolocation", what changes in recommendations?
+17. If the user changes from "absolute accuracy" to "time stability", what should be adjusted?
+18. If the user needs only a specific area/mode, how should retrieval be narrowed?
+19. If a user combines ETAD with other corrections, what risks of double-correction/conflicts exist?
+20. What are the main limitations/known caveats when applying ETAD in practice?
